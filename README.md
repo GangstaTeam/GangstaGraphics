@@ -7,6 +7,13 @@
 Modern graphics for v1.00.2: Direct3D 11 renderer with real sun shadows from every object, ambient occlusion, sky light, relief on bricks, stone and asphalt, street lamps and car lights that light up everything around them, bloom, colour grade and sharper world textures.
 
 ![GangstaGraphics at night](Files/night.jpg)
+![Little Havana street](Files/street.jpg)
+![Trailer park](Files/trailers.jpg)
+![Hotel street](Files/hotel.jpg)
+![Mansion garden](Files/mansion.jpg)
+![Mansion office](Files/office.jpg)
+![Nightclub](Files/club.jpg)
+![Restaurant](Files/restaurant.jpg)
 
 ## Installation
 1. Download [Simple ASI Loader (vorbisfile.dll)](https://github.com/sneakyevil/SimpleASILoader/releases/download/vorbisfile/vorbisfile.dll).

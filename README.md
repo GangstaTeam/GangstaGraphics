@@ -4,7 +4,7 @@
 
 [![LOGO](Files/logo.png)](#)
 
-Modern graphics for v1.00.2: Direct3D 11 renderer with real sun shadows from every object, ambient occlusion, sky light, relief on bricks, stone and asphalt, bloom, colour grade and sharper world textures.
+Modern graphics for v1.00.2: Direct3D 11 renderer with real sun shadows from every object, ambient occlusion, sky light, relief on bricks, stone and asphalt, street lamps and car lights that light up everything around them, bloom, colour grade and sharper world textures.
 
 ## Installation
 1. Download [Simple ASI Loader (vorbisfile.dll)](https://github.com/sneakyevil/SimpleASILoader/releases/download/vorbisfile/vorbisfile.dll).
@@ -16,6 +16,12 @@ Modern graphics for v1.00.2: Direct3D 11 renderer with real sun shadows from eve
 - Needs a Direct3D 11 graphics card. Remove other `d3d9.dll` wrappers from the game folder.
 
 ## Settings
-`plugins\GangstaGraphics\GangstaGraphics.ini` is created on first start: shadows, ambient occlusion, sky light, relief, bloom, colours and textures. The numpad keys switch each effect on and off while playing, the window title shows which ones are on.
+`plugins\GangstaGraphics\GangstaGraphics.ini` is created on first start: shadows, ambient occlusion, sky light, relief, lamp and car lights, bloom, colours and textures. The numpad keys switch each effect on and off while playing, Ctrl+Shift+P the lamp and car lights.
+
+If you already had an ini, add these lines under `[Lighting]` to tune the lights:
+```ini
+PointLightStrength=1.0
+PointLightHighlights=1.0
+```
 
 If something goes wrong, open an issue with your `plugins\GangstaGraphics\GangstaGraphics.log`.
